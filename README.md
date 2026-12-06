@@ -21,6 +21,9 @@ A new project gets its own repository (kebab-case name), created by an org owner
 
 ## Learn Git here
 
+Never used Git or GitHub? Start with the [beginner guide](guide/GitHub-Beginner-Guide.md). It covers everything
+from making an account to merging, on the website (no coding needed), in RStudio, in VS Code or in a terminal.
+
 1. Make a GitHub account, turn on two-factor authentication, and ask an org owner to add you.
 2. Read [CONTRIBUTING.md](CONTRIBUTING.md): the rules for every IHC repository.
 3. Practice the workflow in this repository:
